@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Workout Planner</h2>
+
+    <h3 id="welcome"></h3>
+
+    <!-- Add Workout -->
+    <form id="workoutForm">
+        <input type="text" id="exercise" placeholder="Exercise Name" required>
+        <input type="number" id="sets" placeholder="Sets" required>
+        <input type="number" id="reps" placeholder="Reps" required>
+
+        <button type="submit">Add Workout</button>
+    </form>
+
+    <hr>
+
+    <!-- Workout List -->
+    <table border="1" width="100%">
+        <thead>
+            <tr>
+                <th>Exercise</th>
+                <th>Sets</th>
+                <th>Reps</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="workoutList"></tbody>
+    </table>
+
+    <br>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
